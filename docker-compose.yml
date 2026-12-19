@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: uplift
+      POSTGRES_USER: uplift
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local_demo_only}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U uplift -d uplift"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://uplift:${POSTGRES_PASSWORD:-local_demo_only}@db:5432/uplift
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  postgres_data:

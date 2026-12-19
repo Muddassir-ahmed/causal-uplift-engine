@@ -1,0 +1,109 @@
+{
+  "outcomes_by_arm": {
+    "No E-Mail": {
+      "n": 21306,
+      "visit_rate": 0.10616727682343002,
+      "conversion_rate": 0.005726086548390125,
+      "spend_per_assigned_customer": 0.6527893551112361
+    },
+    "Mens E-Mail": {
+      "n": 21307,
+      "visit_rate": 0.18275684047496127,
+      "conversion_rate": 0.01253109306800582,
+      "spend_per_assigned_customer": 1.422616511005773
+    },
+    "Womens E-Mail": {
+      "n": 21387,
+      "visit_rate": 0.151400383410483,
+      "conversion_rate": 0.008837144059475383,
+      "spend_per_assigned_customer": 1.0772015710478329
+    }
+  },
+  "baseline_balance_smd_vs_control": {
+    "Mens E-Mail": {
+      "recency": 0.006831532454259954,
+      "history": 0.00761286832154239,
+      "mens": -0.0045823256374879625,
+      "womens": 0.007588929691887142,
+      "newbie": -0.0008918953696535328,
+      "history_segment=1) $0 - $100": 0.010916720554376393,
+      "history_segment=2) $100 - $200": -0.016359543173779502,
+      "history_segment=3) $200 - $350": 0.005470713585408414,
+      "history_segment=4) $350 - $500": -0.004257423463175294,
+      "history_segment=5) $500 - $750": -0.009740129383845251,
+      "history_segment=6) $750 - $1,000": 0.006073217597584176,
+      "history_segment=7) $1,000 +": 0.015834592826810663,
+      "zip_code=Rural": 0.01365900039927897,
+      "zip_code=Surburban": -0.01174335672606268,
+      "zip_code=Urban": 0.0019722315768513645,
+      "channel=Multichannel": -0.004181536419632754,
+      "channel=Phone": -0.008275992307117473,
+      "channel=Web": 0.011013588354428299
+    },
+    "Womens E-Mail": {
+      "recency": 0.005180013205688683,
+      "history": 0.006510722458553667,
+      "mens": -0.008630731202832915,
+      "womens": 0.004946313992582152,
+      "newbie": 0.0025567009140795606,
+      "history_segment=1) $0 - $100": -0.0006771130829583109,
+      "history_segment=2) $100 - $200": -0.014286147854542706,
+      "history_segment=3) $200 - $350": 0.011350888687263824,
+      "history_segment=4) $350 - $500": 0.008677899940116288,
+      "history_segment=5) $500 - $750": 0.0006499424018974358,
+      "history_segment=6) $750 - $1,000": -0.008819306801837288,
+      "history_segment=7) $1,000 +": 0.0034993920645670033,
+      "zip_code=Rural": 0.00395850560137286,
+      "zip_code=Surburban": -0.0010891197386245202,
+      "zip_code=Urban": -0.0017628666291550237,
+      "channel=Multichannel": -0.00528289712504171,
+      "channel=Phone": 0.008622833281250204,
+      "channel=Web": -0.005147863897421752
+    }
+  },
+  "conversion_differences_vs_control": {
+    "Mens E-Mail": {
+      "difference": 0.006805006519615695,
+      "ci_95_normal": [
+        0.005000138215573684,
+        0.008609874823657705
+      ],
+      "p_value_two_sided_z": 1.5232235005955427e-13
+    },
+    "Womens E-Mail": {
+      "difference": 0.003111057511085258,
+      "ci_95_normal": [
+        0.0014986481930026369,
+        0.004723466829167879
+      ],
+      "p_value_two_sided_z": 0.00015710512910668448
+    }
+  },
+  "allowed_predictors": [
+    "recency",
+    "history",
+    "mens",
+    "womens",
+    "newbie",
+    "history_segment",
+    "zip_code",
+    "channel"
+  ],
+  "excluded_outcomes": [
+    "visit",
+    "conversion",
+    "spend"
+  ],
+  "pooled_email_effect": {
+    "difference": 0.004954571155268468,
+    "ci_95_normal": [
+      0.003548400667793587,
+      0.006360741642743349
+    ],
+    "p_value_two_sided_z": 4.271613795144971e-10
+  },
+  "allocation_chi_square": {
+    "statistic": 0.20253125000000002,
+    "p_value": 0.9036929575604196
+  }
+}

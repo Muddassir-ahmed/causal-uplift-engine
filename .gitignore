@@ -1,11 +1,18 @@
-﻿.venv/
+.venv/
+venv/
 __pycache__/
 *.py[cod]
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+*.sqlite3-*
 .ipynb_checkpoints/
 .pytest_cache/
-.env
+.vscode/
+.DS_Store
+# Local datasets and generated artifacts
 data/raw/*.csv
-data/processed/*
-!data/processed/.gitkeep
-models/*
-!models/.gitkeep
+data/processed/*.csv
+models/*.joblib

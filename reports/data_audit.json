@@ -1,0 +1,67 @@
+{
+  "source_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "rows": 64000,
+  "columns": [
+    "recency",
+    "history_segment",
+    "history",
+    "mens",
+    "womens",
+    "zip_code",
+    "newbie",
+    "channel",
+    "segment",
+    "visit",
+    "conversion",
+    "spend"
+  ],
+  "missing_by_column": {
+    "recency": 0,
+    "history_segment": 0,
+    "history": 0,
+    "mens": 0,
+    "womens": 0,
+    "zip_code": 0,
+    "newbie": 0,
+    "channel": 0,
+    "segment": 0,
+    "visit": 0,
+    "conversion": 0,
+    "spend": 0
+  },
+  "exact_matching_rows": 6562,
+  "note_on_matching_rows": "No unique customer ID; matching rows must not be removed automatically.",
+  "groups": {
+    "No E-Mail": {
+      "customers": 21306,
+      "visits": 2262,
+      "visit_rate": 0.10616727682343002,
+      "conversions": 122,
+      "conversion_rate": 0.005726086548390125,
+      "total_spend": 13908.33,
+      "mean_spend_per_assigned_customer": 0.6527893551112361
+    },
+    "Mens E-Mail": {
+      "customers": 21307,
+      "visits": 3894,
+      "visit_rate": 0.18275684047496127,
+      "conversions": 267,
+      "conversion_rate": 0.01253109306800582,
+      "total_spend": 30311.69,
+      "mean_spend_per_assigned_customer": 1.422616511005773
+    },
+    "Womens E-Mail": {
+      "customers": 21387,
+      "visits": 3238,
+      "visit_rate": 0.151400383410483,
+      "conversions": 189,
+      "conversion_rate": 0.008837144059475383,
+      "total_spend": 23038.11,
+      "mean_spend_per_assigned_customer": 1.0772015710478329
+    }
+  },
+  "unadjusted_conversion_difference_vs_control": {
+    "Mens E-Mail": 0.006805006519615695,
+    "Womens E-Mail": 0.003111057511085258
+  }
+}

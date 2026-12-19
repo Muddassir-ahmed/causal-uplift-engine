@@ -93,9 +93,6 @@ docker compose exec api python -m database.ingestion
 
 Visit http://127.0.0.1:8000. Stop with `docker compose down`. The included credentials are local demo defaults; change them for a shared environment. PostgreSQL and Docker configuration are provided but were not executed in the build environment. The SQLite/API path was tested.
 
-## Power BI
-
-The completed interactive dashboard is HTML and works offline. CSV exports, data model guidance and DAX measures are included for a native Power BI Desktop dashboard. A `.pbix` file is not included; Power BI Desktop is a separate Windows application and needs to be used to build that file.
 
 ## Scope and attribution
 
